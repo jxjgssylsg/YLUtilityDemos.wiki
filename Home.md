@@ -39,8 +39,7 @@
 
 # 方法目录
 
-- 方法1:`boundingRectWithSize`Demo 1.算出来了具有属性的文字所占有的空间 2.ParagraphStyle属性,例如字体行间距,首行缩进   
-        [效果图](https://raw.githubusercontent.com/jxjgssylsg/YLResources/master/method_1.png)
+- 方法1:`boundingRectWithSize`1.算出来了具有属性的文字所占有的空间 2.ParagraphStyle属性,例如字体行间距,首行缩进 [效果图](https://raw.githubusercontent.com/jxjgssylsg/YLResources/master/method_1.png)
 - 方法2:简单使用`NSDictionary`和`NSMutableDictionary`, 包括初始化,遍历,删除,修改等,建议单步或者断点调试着看
 - 方法3:二维码制作,根据给定的字符串 (`two-dimension code,QR Code`)
        [效果图](https://raw.githubusercontent.com/jxjgssylsg/YLResources/master/method_3.png)
