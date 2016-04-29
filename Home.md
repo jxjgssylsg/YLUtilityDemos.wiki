@@ -41,5 +41,5 @@
 
 - 方法1:`boundingRectWithSize`Demo 1.算出来了具有属性的文字所占有的空间 2.ParagraphStyle属性,例如字体行间距,首行缩进
 - 方法2:简单使用`NSDictionary`和`NSMutableDictionary`, 包括初始化,遍历,删除,修改等,建议单步或者断点调试着看
-- 方法3:二维码制作,根据给定的字符串 (two-dimension code,QR Code)
-- 方法4:制作基本的一个月的日历,可以自行扩展和修改 (calendar)
+- 方法3:二维码制作,根据给定的字符串 (`two-dimension code,QR Code`)
+- 方法4:制作基本的一个月的日历,可以自行扩展和修改 (`calendar`)
